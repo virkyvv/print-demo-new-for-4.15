@@ -1,0 +1,12 @@
+{
+  "name": "World Observer",
+  "description": "An interactive educational platform for children aged 9-15 to observe the world through AI and deposit knowledge in a virtual museum.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered observation",
+    "Interactive virtual museum",
+    "Educational gamification"
+  ]
+}
